@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>당근 클리커</title>
+  <style>
+    body { margin: 0; font-family: sans-serif; background: #DDEFC6; color: #5B4A3F; text-align: center; }
+    h1 { margin-top: 60px; }
+    #score { font-size: 64px; font-weight: 800; margin: 20px 0; }
+    button { font-size: 24px; padding: 16px 36px; border: 0; border-radius: 16px; background: #F08A3C; color: #fff; }
+  </style>
+</head>
+<body>
+  <h1>당근 클리커</h1>
+  <div id="score">0</div>
+  <button id="carrot">당근 뽑기</button>
+  <script>
+    let score = 0;
+    document.getElementById("carrot").addEventListener("click", () => {
+      score += 1;
+      document.getElementById("score").textContent = score;
+    });
+  </script>
+</body>
+</html>
